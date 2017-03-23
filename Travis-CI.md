@@ -89,6 +89,7 @@ after_script:
   - docker stop containername
   - docker rm containername
 ```
+This step is not mandatory since the running Virtual Environment will be deleted in any case after the end of the test.
 
 ### 2. Persistent containers
 
